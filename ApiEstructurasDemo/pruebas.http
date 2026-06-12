@@ -1,0 +1,16 @@
+### 1. Prueba del método GET 
+GET http://localhost:5253/api/nodos
+
+###
+
+### 2. Prueba del método POST 
+POST http://localhost:5253/api/nodos
+Content-Type: application/json
+
+{
+    "id": 15,
+    "valor": "Nuevo Nodo Derecho"
+}
+
+
+
